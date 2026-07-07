@@ -20,9 +20,6 @@
     "unzipper": "^0.12.3",
     "zod": "^3.25.67"
   },
-  "pnpm": {
-    "onlyBuiltDependencies": ["esbuild"]
-  },
   "devDependencies": {
     "@types/node": "^22.15.0",
     "@types/unzipper": "^0.10.11",
