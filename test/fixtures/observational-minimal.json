@@ -1,0 +1,17 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT05600003",
+      "organization": { "fullName": "Registry Consortium", "class": "NETWORK" },
+      "briefTitle": "Minimal Observational Registry Record"
+    },
+    "statusModule": {
+      "overallStatus": "UNKNOWN",
+      "lastUpdatePostDateStruct": { "date": "2023-11-02", "type": "ACTUAL" }
+    },
+    "designModule": {
+      "studyType": "OBSERVATIONAL"
+    }
+  },
+  "hasResults": false
+}

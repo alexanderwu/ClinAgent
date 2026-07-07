@@ -1,0 +1,34 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT03000001",
+      "organization": { "fullName": "Example University Medical Center", "class": "OTHER" },
+      "briefTitle": "Withdrawn Study of Something That Never Started"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2019-08",
+      "overallStatus": "WITHDRAWN",
+      "whyStopped": "Study withdrawn prior to enrollment due to loss of funding",
+      "expandedAccessInfo": { "hasExpandedAccess": false },
+      "studyFirstSubmitDate": "2017-05-02",
+      "studyFirstPostDateStruct": { "date": "2017-05-04", "type": "ACTUAL" },
+      "lastUpdateSubmitDate": "2019-08-12",
+      "lastUpdatePostDateStruct": { "date": "2019-08-14", "type": "ACTUAL" }
+    },
+    "descriptionModule": {
+      "briefSummary": "This study was withdrawn before any participants were enrolled."
+    },
+    "conditionsModule": {
+      "conditions": ["Type 2 Diabetes Mellitus", "Obesity"]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": ["PHASE1", "PHASE2"],
+      "enrollmentInfo": { "count": 0, "type": "ACTUAL" }
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": { "versionHolder": "2024-06-14" }
+  },
+  "hasResults": false
+}

@@ -1,0 +1,34 @@
+{
+  "name": "clinagent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RAG application over ClinicalTrials.gov study records — Phase 1: ingestion pipeline",
+  "type": "module",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "ingest": "tsx src/cli.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "tsx src/db/migrate.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.2",
+    "postgres": "^3.4.7",
+    "unzipper": "^0.12.3",
+    "zod": "^3.25.67"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/unzipper": "^0.10.11",
+    "drizzle-kit": "^0.31.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

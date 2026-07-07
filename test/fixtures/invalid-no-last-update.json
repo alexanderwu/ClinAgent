@@ -1,0 +1,11 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT09900004",
+      "briefTitle": "Record Missing Its Last Update Post Date"
+    },
+    "statusModule": {
+      "overallStatus": "COMPLETED"
+    }
+  }
+}

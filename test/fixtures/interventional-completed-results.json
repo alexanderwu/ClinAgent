@@ -1,0 +1,83 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04280705",
+      "orgStudyIdInfo": { "id": "20-0006" },
+      "organization": { "fullName": "National Institute of Allergy and Infectious Diseases (NIAID)", "class": "NIH" },
+      "briefTitle": "Adaptive COVID-19 Treatment Trial (ACTT)",
+      "officialTitle": "A Multicenter, Adaptive, Randomized Blinded Controlled Trial of the Safety and Efficacy of Investigational Therapeutics for the Treatment of COVID-19 in Hospitalized Adults"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2021-04",
+      "overallStatus": "COMPLETED",
+      "expandedAccessInfo": { "hasExpandedAccess": false },
+      "startDateStruct": { "date": "2020-02-21", "type": "ACTUAL" },
+      "primaryCompletionDateStruct": { "date": "2020-05-21", "type": "ACTUAL" },
+      "completionDateStruct": { "date": "2020-05-21", "type": "ACTUAL" },
+      "studyFirstSubmitDate": "2020-02-19",
+      "studyFirstPostDateStruct": { "date": "2020-02-21", "type": "ACTUAL" },
+      "lastUpdateSubmitDate": "2021-04-26",
+      "lastUpdatePostDateStruct": { "date": "2021-04-28", "type": "ACTUAL" }
+    },
+    "sponsorCollaboratorsModule": {
+      "responsibleParty": { "type": "SPONSOR" },
+      "leadSponsor": { "name": "National Institute of Allergy and Infectious Diseases (NIAID)", "class": "NIH" }
+    },
+    "descriptionModule": {
+      "briefSummary": "ACTT is a multicenter, adaptive, randomized, blinded controlled trial of the safety and efficacy of investigational therapeutic agents in hospitalized adults diagnosed with COVID-19.",
+      "detailedDescription": "This study is an adaptive, randomized, double-blind, placebo-controlled trial to evaluate the safety and efficacy of novel therapeutic agents in hospitalized adults diagnosed with COVID-19. The study will compare different investigational therapeutic agents to a control arm."
+    },
+    "conditionsModule": {
+      "conditions": ["COVID-19"],
+      "keywords": ["SARS-CoV-2"]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": ["PHASE3"],
+      "designInfo": {
+        "allocation": "RANDOMIZED",
+        "interventionModel": "PARALLEL",
+        "primaryPurpose": "TREATMENT",
+        "maskingInfo": { "masking": "QUADRUPLE" }
+      },
+      "enrollmentInfo": { "count": 1062, "type": "ACTUAL" }
+    },
+    "armsInterventionsModule": {
+      "armGroups": [
+        { "label": "Remdesivir", "type": "EXPERIMENTAL", "interventionNames": ["Drug: Remdesivir"] },
+        { "label": "Placebo", "type": "PLACEBO_COMPARATOR", "interventionNames": ["Drug: Placebo"] }
+      ],
+      "interventions": [
+        { "type": "DRUG", "name": "Remdesivir", "description": "200 mg of remdesivir IV on Day 1, followed by 100 mg once-daily maintenance doses.", "armGroupLabels": ["Remdesivir"] },
+        { "type": "DRUG", "name": "Placebo", "description": "Placebo administered IV.", "armGroupLabels": ["Placebo"] }
+      ]
+    },
+    "outcomesModule": {
+      "primaryOutcomes": [
+        { "measure": "Time to Recovery", "description": "Day of recovery is defined as the first day on which the subject satisfies one of three category criteria.", "timeFrame": "Day 1 through Day 29" }
+      ]
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Admitted to a hospital with symptoms suggestive of COVID-19 infection.\n* Subject (or legally authorized representative) provides informed consent.\n\nExclusion Criteria:\n\n* ALT or AST > 5 times the upper limit of normal.\n* Pregnancy or breast feeding.",
+      "healthyVolunteers": false,
+      "sex": "ALL",
+      "minimumAge": "18 Years",
+      "stdAges": ["ADULT", "OLDER_ADULT"]
+    }
+  },
+  "resultsSection": {
+    "participantFlowModule": {
+      "groups": [
+        { "id": "FG000", "title": "Remdesivir" },
+        { "id": "FG001", "title": "Placebo" }
+      ]
+    }
+  },
+  "derivedSection": {
+    "miscInfoModule": { "versionHolder": "2024-06-14" },
+    "conditionBrowseModule": {
+      "meshes": [{ "id": "D000086382", "term": "COVID-19" }]
+    }
+  },
+  "hasResults": true
+}

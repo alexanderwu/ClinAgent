@@ -1,0 +1,39 @@
+{
+  "protocolSection": {
+    "identificationModule": {
+      "nctId": "NCT04800002",
+      "organization": { "fullName": "Beispiel Klinikum", "class": "OTHER" },
+      "briefTitle": "Recruiting Trial With Month-Precision Dates",
+      "officialTitle": "A Phase 2 Open-Label Study With Partial Protocol Dates"
+    },
+    "statusModule": {
+      "statusVerifiedDate": "2026-01",
+      "overallStatus": "RECRUITING",
+      "expandedAccessInfo": { "hasExpandedAccess": false },
+      "startDateStruct": { "date": "2021-03", "type": "ACTUAL" },
+      "primaryCompletionDateStruct": { "date": "2025-12", "type": "ESTIMATED" },
+      "completionDateStruct": { "date": "2026", "type": "ESTIMATED" },
+      "studyFirstSubmitDate": "2021-02-15",
+      "studyFirstPostDateStruct": { "date": "2021-02-18", "type": "ACTUAL" },
+      "lastUpdateSubmitDate": "2026-01-05",
+      "lastUpdatePostDateStruct": { "date": "2026-01-07", "type": "ACTUAL" }
+    },
+    "descriptionModule": {
+      "briefSummary": "An open-label phase 2 study whose protocol dates are published at month or year precision only."
+    },
+    "conditionsModule": {
+      "conditions": ["Glioblastoma"]
+    },
+    "designModule": {
+      "studyType": "INTERVENTIONAL",
+      "phases": ["PHASE2"],
+      "enrollmentInfo": { "count": 48, "type": "ESTIMATED" }
+    },
+    "eligibilityModule": {
+      "eligibilityCriteria": "Inclusion Criteria:\n\n* Histologically confirmed glioblastoma.\n\nExclusion Criteria:\n\n* Prior bevacizumab therapy.",
+      "sex": "ALL",
+      "minimumAge": "18 Years"
+    }
+  },
+  "hasResults": false
+}
